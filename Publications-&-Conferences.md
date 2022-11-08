@@ -6,7 +6,7 @@
 
 # Conferences
 
-* Dabiri, Z., Hölbling, D., Abad, L., & Robson, B. A. (2022). [Assessing the suitability of DEMs derived from Sentinel-1 data for landslide volume estimation](https://express.converia.de/frontend/index.php?page_id=22746&additions_conferenceschedule_action=detail&additions_conferenceschedule_controller=paperList&pid=62851&hash=9bac4561ddd8ad6c0a86d71c29e02013bf7b61488b01e3a734da12fc3bb646e4). Abstract from  **Living Planet Symposium**, Bonn, Germany. [Poster]().
+* Dabiri, Z., Hölbling, D., Abad, L., & Robson, B. A. (2022). [Assessing the suitability of DEMs derived from Sentinel-1 data for landslide volume estimation](https://express.converia.de/frontend/index.php?page_id=22746&additions_conferenceschedule_action=detail&additions_conferenceschedule_controller=paperList&pid=62851&hash=9bac4561ddd8ad6c0a86d71c29e02013bf7b61488b01e3a734da12fc3bb646e4). Abstract from  **Living Planet Symposium**, Bonn, Germany. [Poster](https://www.researchgate.net/publication/365197965_Assessing_the_suitability_of_DEMs_derived_from_Sentinel-1_data_for_landslide_volume_estimation).
 
 * Abad, L., Hölbling, D. W., Dabiri, Z., & Robson, B. A. (2022). [An open-source Python package for DEM generation and landslide volume estimation based on Sentinel-1 imagery](https://doi.org/10.5194/egusphere-egu22-693). Abstract from **EGU General Assembly 2022**, Wien, Österreich. [Display material](https://presentations.copernicus.org/EGU22/EGU22-693_presentation-h520626.pdf).
 
