@@ -1,0 +1,1 @@
+* Felix Kröber wrote a blog-post from his Summer School project in 2022 about [S-1 based DEM generation](https://fkroeber.de/masters-programme/plus/remote-sensing/s-1-based-dem-generation/) using SliDEM.
