@@ -6,6 +6,12 @@ If you generated your CSV file with `scripts/0_query_s1.py` and then opened your
 
 `snaphu` has proven to be a whole world on its own. Some errors we have encountered are:
 
+### 1. Empty `snaphu.conf` file
+
+Possible causes are:
+
+- Your AOI is too small and no unwrapping can be performed in the area.
+
 ### 1. *Intensity-normalization averaging box too large for input array size*
 
 Possible causes are: 
